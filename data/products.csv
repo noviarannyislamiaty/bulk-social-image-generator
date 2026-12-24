@@ -1,0 +1,22 @@
+id,name,category,price,old_price,tagline,accent,image,branch_count
+CK-001,Country Sourdough,bread,6.98,9.71,"Small batch, big flavour",#2F4B3A,images/bread.png,14
+CK-002,Seeded Rye Loaf,bread,7.66,,Warm from our ovens,#7A3E1D,images/bread.png,14
+CK-003,Olive & Rosemary Focaccia,bread,6.63,9.85,"Small batch, big flavour",#7A3E1D,images/bread.png,14
+CK-004,"Extra Large Honey Oat Bloomer With Toasted Sunflower, Pumpkin, Flax And Poppy Seeds Topped With Wildflower Honey Glaze And Sea Salt Flakes Family Size Edition",bread,6.43,,Hand-shaped every morning,#E8C468,images/bread.png,14
+CK-005,Spelt Batard,bread,4.04,,Baked before sunrise,#2F4B3A,images/bread.png,14
+CK-006,Butter Croissant,pastry,7.39,10.73,Made with stone-ground flour,#7A3E1D,images/pastry.png,14
+CK-007,Almond Croissant,pastry,3.15,3.65,Warm from our ovens,#8C2F39,images/pastry.png,14
+CK-008,Pain au Chocolat,pastry,8.15,,Warm from our ovens,#7A3E1D,images/missing_photo.png,14
+CK-009,Cardamom Knot,pastry,9.31,11.81,Hand-shaped every morning,#8C2F39,images/pastry.png,14
+CK-010,Raspberry Danish,pastry,6.54,,Baked before sunrise,#2F4B3A,images/pastry.png,14
+CK-011,Lemon Drizzle Slice,cake,22.55,,"Small batch, big flavour",#7A3E1D,images/cake.png,14
+CK-012,Carrot Cake,cake,13.12,,Made with stone-ground flour,#2F4B3A,images/cake.png,14
+CK-013,Dark Chocolate Torte,cake,12.88,17.97,Hand-shaped every morning,#7A3E1D,images/cake.png,14
+CK-014,Pistachio Loaf Cake,cake,18.62,22.37,"Small batch, big flavour",#E8C468,images/cake.png,14
+CK-015,Brown Butter Cookie,cookie,5.16,,Hand-shaped every morning,#2F4B3A,images/cookie.png,14
+CK-016,Oat & Raisin Cookie,cookie,7.29,,Baked before sunrise,#2F4B3A,images/cookie.png,14
+CK-017,Double Choc Cookie,cookie,8.25,,Only at Crumb & Kettle,#8C2F39,images/cookie.png,14
+CK-018,Ginger Snap Trio,cookie,2.96,,Warm from our ovens,#8C2F39,images/cookie.png,14
+CK-019,Spiced Pear Galette,seasonal,3.99,,Hand-shaped every morning,#E8C468,images/seasonal.png,14
+CK-020,Winter Stollen,seasonal,3.50,4.19,Warm from our ovens,#8C2F39,images/seasonal.png,14
+CK-021,Cinnamon Bun Wreath,seasonal,7.73,,Warm from our ovens,#E8C468,images/seasonal.png,14

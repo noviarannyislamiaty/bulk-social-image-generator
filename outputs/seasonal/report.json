@@ -1,0 +1,300 @@
+{
+  "summary": {
+    "template": "ck-seasonal-gradient",
+    "rows": 21,
+    "sizes": [
+      "post",
+      "story",
+      "link"
+    ],
+    "images": 63,
+    "images_with_errors": 12,
+    "issues_by_code": {
+      "LOW_CONTRAST": 12,
+      "MISSING_IMAGE": 3,
+      "TEXT_OVERFLOW": 1
+    },
+    "issues_by_level": {
+      "error": 13,
+      "warning": 3
+    },
+    "mean_render_ms": 122.0,
+    "palette_contrast": [
+      {
+        "a": "berry",
+        "b": "cream",
+        "ratio": 6.02,
+        "aa_normal": true,
+        "aa_large": true,
+        "aaa_normal": false
+      },
+      {
+        "a": "berry",
+        "b": "espresso",
+        "ratio": 2.24,
+        "aa_normal": false,
+        "aa_large": false,
+        "aaa_normal": false
+      },
+      {
+        "a": "berry",
+        "b": "sand",
+        "ratio": 4.49,
+        "aa_normal": false,
+        "aa_large": true,
+        "aaa_normal": false
+      },
+      {
+        "a": "berry",
+        "b": "white",
+        "ratio": 6.45,
+        "aa_normal": true,
+        "aa_large": true,
+        "aaa_normal": false
+      },
+      {
+        "a": "cream",
+        "b": "espresso",
+        "ratio": 13.51,
+        "aa_normal": true,
+        "aa_large": true,
+        "aaa_normal": true
+      },
+      {
+        "a": "cream",
+        "b": "sand",
+        "ratio": 1.34,
+        "aa_normal": false,
+        "aa_large": false,
+        "aaa_normal": false
+      },
+      {
+        "a": "cream",
+        "b": "white",
+        "ratio": 1.07,
+        "aa_normal": false,
+        "aa_large": false,
+        "aaa_normal": false
+      },
+      {
+        "a": "espresso",
+        "b": "sand",
+        "ratio": 10.07,
+        "aa_normal": true,
+        "aa_large": true,
+        "aaa_normal": true
+      },
+      {
+        "a": "espresso",
+        "b": "white",
+        "ratio": 14.47,
+        "aa_normal": true,
+        "aa_large": true,
+        "aaa_normal": true
+      },
+      {
+        "a": "sand",
+        "b": "white",
+        "ratio": 1.44,
+        "aa_normal": false,
+        "aa_large": false,
+        "aaa_normal": false
+      }
+    ]
+  },
+  "issues": [
+    {
+      "level": "error",
+      "code": "TEXT_OVERFLOW",
+      "message": "text does not fit at min size 30px (158 chars); truncated with ellipsis",
+      "layer": "name",
+      "size": "post",
+      "row_id": "CK-004"
+    },
+    {
+      "level": "error",
+      "code": "LOW_CONTRAST",
+      "message": "contrast 1.25:1 < 3.0:1 (AA, 52px) for #E8C468 on ~#F6E0C0",
+      "layer": "tagline",
+      "size": "post",
+      "row_id": "CK-004"
+    },
+    {
+      "level": "error",
+      "code": "LOW_CONTRAST",
+      "message": "contrast 1.25:1 < 3.0:1 (AA, 52px) for #E8C468 on ~#F6E0C0",
+      "layer": "tagline",
+      "size": "story",
+      "row_id": "CK-004"
+    },
+    {
+      "level": "error",
+      "code": "LOW_CONTRAST",
+      "message": "contrast 1.32:1 < 3.0:1 (AA, 30px) for #E8C468 on ~#F8E4C7",
+      "layer": "tagline",
+      "size": "link",
+      "row_id": "CK-004"
+    },
+    {
+      "level": "warning",
+      "code": "MISSING_IMAGE",
+      "message": "image not found: 'images/missing_photo.png', placeholder drawn",
+      "layer": "photo",
+      "size": "post",
+      "row_id": "CK-008"
+    },
+    {
+      "level": "warning",
+      "code": "MISSING_IMAGE",
+      "message": "image not found: 'images/missing_photo.png', placeholder drawn",
+      "layer": "photo",
+      "size": "story",
+      "row_id": "CK-008"
+    },
+    {
+      "level": "warning",
+      "code": "MISSING_IMAGE",
+      "message": "image not found: 'images/missing_photo.png', placeholder drawn",
+      "layer": "photo",
+      "size": "link",
+      "row_id": "CK-008"
+    },
+    {
+      "level": "error",
+      "code": "LOW_CONTRAST",
+      "message": "contrast 1.25:1 < 3.0:1 (AA, 52px) for #E8C468 on ~#F6E0C0",
+      "layer": "tagline",
+      "size": "post",
+      "row_id": "CK-014"
+    },
+    {
+      "level": "error",
+      "code": "LOW_CONTRAST",
+      "message": "contrast 1.25:1 < 3.0:1 (AA, 52px) for #E8C468 on ~#F6E0C0",
+      "layer": "tagline",
+      "size": "story",
+      "row_id": "CK-014"
+    },
+    {
+      "level": "error",
+      "code": "LOW_CONTRAST",
+      "message": "contrast 1.32:1 < 3.0:1 (AA, 30px) for #E8C468 on ~#F8E4C7",
+      "layer": "tagline",
+      "size": "link",
+      "row_id": "CK-014"
+    },
+    {
+      "level": "error",
+      "code": "LOW_CONTRAST",
+      "message": "contrast 1.25:1 < 3.0:1 (AA, 52px) for #E8C468 on ~#F6E0C0",
+      "layer": "tagline",
+      "size": "post",
+      "row_id": "CK-019"
+    },
+    {
+      "level": "error",
+      "code": "LOW_CONTRAST",
+      "message": "contrast 1.25:1 < 3.0:1 (AA, 52px) for #E8C468 on ~#F6E0C0",
+      "layer": "tagline",
+      "size": "story",
+      "row_id": "CK-019"
+    },
+    {
+      "level": "error",
+      "code": "LOW_CONTRAST",
+      "message": "contrast 1.32:1 < 3.0:1 (AA, 30px) for #E8C468 on ~#F8E4C7",
+      "layer": "tagline",
+      "size": "link",
+      "row_id": "CK-019"
+    },
+    {
+      "level": "error",
+      "code": "LOW_CONTRAST",
+      "message": "contrast 1.25:1 < 3.0:1 (AA, 52px) for #E8C468 on ~#F6E0C0",
+      "layer": "tagline",
+      "size": "post",
+      "row_id": "CK-021"
+    },
+    {
+      "level": "error",
+      "code": "LOW_CONTRAST",
+      "message": "contrast 1.25:1 < 3.0:1 (AA, 52px) for #E8C468 on ~#F6E0C0",
+      "layer": "tagline",
+      "size": "story",
+      "row_id": "CK-021"
+    },
+    {
+      "level": "error",
+      "code": "LOW_CONTRAST",
+      "message": "contrast 1.32:1 < 3.0:1 (AA, 30px) for #E8C468 on ~#F8E4C7",
+      "layer": "tagline",
+      "size": "link",
+      "row_id": "CK-021"
+    }
+  ],
+  "files": [
+    "ck-001_post.png",
+    "ck-001_story.png",
+    "ck-001_link.png",
+    "ck-002_post.png",
+    "ck-002_story.png",
+    "ck-002_link.png",
+    "ck-003_post.png",
+    "ck-003_story.png",
+    "ck-003_link.png",
+    "ck-004_post.png",
+    "ck-004_story.png",
+    "ck-004_link.png",
+    "ck-005_post.png",
+    "ck-005_story.png",
+    "ck-005_link.png",
+    "ck-006_post.png",
+    "ck-006_story.png",
+    "ck-006_link.png",
+    "ck-007_post.png",
+    "ck-007_story.png",
+    "ck-007_link.png",
+    "ck-008_post.png",
+    "ck-008_story.png",
+    "ck-008_link.png",
+    "ck-009_post.png",
+    "ck-009_story.png",
+    "ck-009_link.png",
+    "ck-010_post.png",
+    "ck-010_story.png",
+    "ck-010_link.png",
+    "ck-011_post.png",
+    "ck-011_story.png",
+    "ck-011_link.png",
+    "ck-012_post.png",
+    "ck-012_story.png",
+    "ck-012_link.png",
+    "ck-013_post.png",
+    "ck-013_story.png",
+    "ck-013_link.png",
+    "ck-014_post.png",
+    "ck-014_story.png",
+    "ck-014_link.png",
+    "ck-015_post.png",
+    "ck-015_story.png",
+    "ck-015_link.png",
+    "ck-016_post.png",
+    "ck-016_story.png",
+    "ck-016_link.png",
+    "ck-017_post.png",
+    "ck-017_story.png",
+    "ck-017_link.png",
+    "ck-018_post.png",
+    "ck-018_story.png",
+    "ck-018_link.png",
+    "ck-019_post.png",
+    "ck-019_story.png",
+    "ck-019_link.png",
+    "ck-020_post.png",
+    "ck-020_story.png",
+    "ck-020_link.png",
+    "ck-021_post.png",
+    "ck-021_story.png",
+    "ck-021_link.png"
+  ]
+}

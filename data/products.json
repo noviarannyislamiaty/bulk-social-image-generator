@@ -1,0 +1,235 @@
+{
+  "rows": [
+    {
+      "id": "CK-001",
+      "name": "Country Sourdough",
+      "category": "bread",
+      "price": "6.98",
+      "old_price": "9.71",
+      "tagline": "Small batch, big flavour",
+      "accent": "#2F4B3A",
+      "image": "images/bread.png",
+      "branch_count": 14
+    },
+    {
+      "id": "CK-002",
+      "name": "Seeded Rye Loaf",
+      "category": "bread",
+      "price": "7.66",
+      "old_price": "",
+      "tagline": "Warm from our ovens",
+      "accent": "#7A3E1D",
+      "image": "images/bread.png",
+      "branch_count": 14
+    },
+    {
+      "id": "CK-003",
+      "name": "Olive & Rosemary Focaccia",
+      "category": "bread",
+      "price": "6.63",
+      "old_price": "9.85",
+      "tagline": "Small batch, big flavour",
+      "accent": "#7A3E1D",
+      "image": "images/bread.png",
+      "branch_count": 14
+    },
+    {
+      "id": "CK-004",
+      "name": "Extra Large Honey Oat Bloomer With Toasted Sunflower, Pumpkin, Flax And Poppy Seeds Topped With Wildflower Honey Glaze And Sea Salt Flakes Family Size Edition",
+      "category": "bread",
+      "price": "6.43",
+      "old_price": "",
+      "tagline": "Hand-shaped every morning",
+      "accent": "#E8C468",
+      "image": "images/bread.png",
+      "branch_count": 14
+    },
+    {
+      "id": "CK-005",
+      "name": "Spelt Batard",
+      "category": "bread",
+      "price": "4.04",
+      "old_price": "",
+      "tagline": "Baked before sunrise",
+      "accent": "#2F4B3A",
+      "image": "images/bread.png",
+      "branch_count": 14
+    },
+    {
+      "id": "CK-006",
+      "name": "Butter Croissant",
+      "category": "pastry",
+      "price": "7.39",
+      "old_price": "10.73",
+      "tagline": "Made with stone-ground flour",
+      "accent": "#7A3E1D",
+      "image": "images/pastry.png",
+      "branch_count": 14
+    },
+    {
+      "id": "CK-007",
+      "name": "Almond Croissant",
+      "category": "pastry",
+      "price": "3.15",
+      "old_price": "3.65",
+      "tagline": "Warm from our ovens",
+      "accent": "#8C2F39",
+      "image": "images/pastry.png",
+      "branch_count": 14
+    },
+    {
+      "id": "CK-008",
+      "name": "Pain au Chocolat",
+      "category": "pastry",
+      "price": "8.15",
+      "old_price": "",
+      "tagline": "Warm from our ovens",
+      "accent": "#7A3E1D",
+      "image": "images/missing_photo.png",
+      "branch_count": 14
+    },
+    {
+      "id": "CK-009",
+      "name": "Cardamom Knot",
+      "category": "pastry",
+      "price": "9.31",
+      "old_price": "11.81",
+      "tagline": "Hand-shaped every morning",
+      "accent": "#8C2F39",
+      "image": "images/pastry.png",
+      "branch_count": 14
+    },
+    {
+      "id": "CK-010",
+      "name": "Raspberry Danish",
+      "category": "pastry",
+      "price": "6.54",
+      "old_price": "",
+      "tagline": "Baked before sunrise",
+      "accent": "#2F4B3A",
+      "image": "images/pastry.png",
+      "branch_count": 14
+    },
+    {
+      "id": "CK-011",
+      "name": "Lemon Drizzle Slice",
+      "category": "cake",
+      "price": "22.55",
+      "old_price": "",
+      "tagline": "Small batch, big flavour",
+      "accent": "#7A3E1D",
+      "image": "images/cake.png",
+      "branch_count": 14
+    },
+    {
+      "id": "CK-012",
+      "name": "Carrot Cake",
+      "category": "cake",
+      "price": "13.12",
+      "old_price": "",
+      "tagline": "Made with stone-ground flour",
+      "accent": "#2F4B3A",
+      "image": "images/cake.png",
+      "branch_count": 14
+    },
+    {
+      "id": "CK-013",
+      "name": "Dark Chocolate Torte",
+      "category": "cake",
+      "price": "12.88",
+      "old_price": "17.97",
+      "tagline": "Hand-shaped every morning",
+      "accent": "#7A3E1D",
+      "image": "images/cake.png",
+      "branch_count": 14
+    },
+    {
+      "id": "CK-014",
+      "name": "Pistachio Loaf Cake",
+      "category": "cake",
+      "price": "18.62",
+      "old_price": "22.37",
+      "tagline": "Small batch, big flavour",
+      "accent": "#E8C468",
+      "image": "images/cake.png",
+      "branch_count": 14
+    },
+    {
+      "id": "CK-015",
+      "name": "Brown Butter Cookie",
+      "category": "cookie",
+      "price": "5.16",
+      "old_price": "",
+      "tagline": "Hand-shaped every morning",
+      "accent": "#2F4B3A",
+      "image": "images/cookie.png",
+      "branch_count": 14
+    },
+    {
+      "id": "CK-016",
+      "name": "Oat & Raisin Cookie",
+      "category": "cookie",
+      "price": "7.29",
+      "old_price": "",
+      "tagline": "Baked before sunrise",
+      "accent": "#2F4B3A",
+      "image": "images/cookie.png",
+      "branch_count": 14
+    },
+    {
+      "id": "CK-017",
+      "name": "Double Choc Cookie",
+      "category": "cookie",
+      "price": "8.25",
+      "old_price": "",
+      "tagline": "Only at Crumb & Kettle",
+      "accent": "#8C2F39",
+      "image": "images/cookie.png",
+      "branch_count": 14
+    },
+    {
+      "id": "CK-018",
+      "name": "Ginger Snap Trio",
+      "category": "cookie",
+      "price": "2.96",
+      "old_price": "",
+      "tagline": "Warm from our ovens",
+      "accent": "#8C2F39",
+      "image": "images/cookie.png",
+      "branch_count": 14
+    },
+    {
+      "id": "CK-019",
+      "name": "Spiced Pear Galette",
+      "category": "seasonal",
+      "price": "3.99",
+      "old_price": "",
+      "tagline": "Hand-shaped every morning",
+      "accent": "#E8C468",
+      "image": "images/seasonal.png",
+      "branch_count": 14
+    },
+    {
+      "id": "CK-020",
+      "name": "Winter Stollen",
+      "category": "seasonal",
+      "price": "3.50",
+      "old_price": "4.19",
+      "tagline": "Warm from our ovens",
+      "accent": "#8C2F39",
+      "image": "images/seasonal.png",
+      "branch_count": 14
+    },
+    {
+      "id": "CK-021",
+      "name": "Cinnamon Bun Wreath",
+      "category": "seasonal",
+      "price": "7.73",
+      "old_price": "",
+      "tagline": "Warm from our ovens",
+      "accent": "#E8C468",
+      "image": "images/seasonal.png",
+      "branch_count": 14
+    }
+  ]
+}

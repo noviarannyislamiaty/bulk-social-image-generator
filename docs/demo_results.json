@@ -1,0 +1,40 @@
+{
+  "font": "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf",
+  "rows": 21,
+  "promo": {
+    "images": 63,
+    "images_with_errors": 2,
+    "issues_by_code": {
+      "MISSING_IMAGE": 3,
+      "TEXT_OVERFLOW": 2
+    },
+    "issues_by_level": {
+      "error": 2,
+      "warning": 3
+    },
+    "mean_render_ms": 63.4,
+    "wall_seconds": 12.4,
+    "contrast_failing_rows": []
+  },
+  "seasonal": {
+    "images": 63,
+    "images_with_errors": 12,
+    "issues_by_code": {
+      "LOW_CONTRAST": 12,
+      "MISSING_IMAGE": 3,
+      "TEXT_OVERFLOW": 1
+    },
+    "issues_by_level": {
+      "error": 13,
+      "warning": 3
+    },
+    "mean_render_ms": 122.0,
+    "wall_seconds": 25.47,
+    "contrast_failing_rows": [
+      "CK-004",
+      "CK-014",
+      "CK-019",
+      "CK-021"
+    ]
+  }
+}

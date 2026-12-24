@@ -1,0 +1,245 @@
+{
+  "name": "ck-product-promo",
+  "description": "Crumb & Kettle product promo: photo, name, tagline, price pill, optional discount roundel",
+  "palette": {
+    "cream": "#FBF4E8",
+    "espresso": "#3B2418",
+    "olive": "#4F5D2F",
+    "berry": "#B3263B",
+    "honey": "#E8C468",
+    "white": "#FFFFFF"
+  },
+  "background": {
+    "type": "solid",
+    "color": "@cream"
+  },
+  "layers": [
+    {
+      "id": "band",
+      "type": "rect",
+      "box": [
+        0,
+        0,
+        1,
+        0.16
+      ],
+      "fill": "@espresso"
+    },
+    {
+      "id": "brand",
+      "type": "text",
+      "box": [
+        0.08,
+        0.05,
+        0.6,
+        0.07
+      ],
+      "text": "CRUMB & KETTLE",
+      "color": "@cream",
+      "bold": true,
+      "max_size": 46,
+      "min_size": 20,
+      "valign": "middle"
+    },
+    {
+      "id": "photo",
+      "type": "image",
+      "box": [
+        0.08,
+        0.2,
+        0.84,
+        0.5
+      ],
+      "src": "{image}",
+      "radius": 0.06
+    },
+    {
+      "id": "name",
+      "type": "text",
+      "box": [
+        0.08,
+        0.73,
+        0.6,
+        0.14
+      ],
+      "text": "{name}",
+      "color": "@espresso",
+      "bold": true,
+      "max_size": 70,
+      "min_size": 30,
+      "max_lines": 3,
+      "valign": "middle"
+    },
+    {
+      "id": "tagline",
+      "type": "text",
+      "box": [
+        0.08,
+        0.875,
+        0.6,
+        0.065
+      ],
+      "text": "{tagline}",
+      "color": "@olive",
+      "max_size": 34,
+      "min_size": 18,
+      "valign": "top"
+    },
+    {
+      "id": "price",
+      "type": "badge",
+      "shape": "pill",
+      "box": [
+        0.7,
+        0.76,
+        0.22,
+        0.1
+      ],
+      "text": "{price_label}",
+      "fill": "@espresso",
+      "text_color": "@cream",
+      "max_size": 56,
+      "min_size": 20
+    },
+    {
+      "id": "discount",
+      "type": "badge",
+      "shape": "circle",
+      "box": [
+        0.72,
+        0.1,
+        0.2,
+        0.2
+      ],
+      "text": "{discount_label}",
+      "fill": "@berry",
+      "text_color": "@white",
+      "show_if": "discount_pct",
+      "max_size": 64,
+      "min_size": 20
+    }
+  ],
+  "overrides": {
+    "story": {
+      "band": {
+        "box": [
+          0,
+          0,
+          1,
+          0.22
+        ]
+      },
+      "brand": {
+        "box": [
+          0.08,
+          0.14,
+          0.6,
+          0.05
+        ]
+      },
+      "photo": {
+        "box": [
+          0.08,
+          0.25,
+          0.84,
+          0.36
+        ]
+      },
+      "name": {
+        "box": [
+          0.08,
+          0.63,
+          0.84,
+          0.1
+        ],
+        "max_size": 84
+      },
+      "tagline": {
+        "box": [
+          0.08,
+          0.735,
+          0.84,
+          0.04
+        ],
+        "max_size": 40
+      },
+      "price": {
+        "box": [
+          0.08,
+          0.775,
+          0.34,
+          0.045
+        ]
+      },
+      "discount": {
+        "box": [
+          0.68,
+          0.19,
+          0.25,
+          0.14
+        ]
+      }
+    },
+    "link": {
+      "band": {
+        "box": [
+          0,
+          0,
+          0.045,
+          1
+        ]
+      },
+      "brand": {
+        "box": [
+          0.48,
+          0.08,
+          0.44,
+          0.09
+        ],
+        "color": "@espresso"
+      },
+      "photo": {
+        "box": [
+          0.08,
+          0.08,
+          0.36,
+          0.84
+        ],
+        "radius": 0.08
+      },
+      "name": {
+        "box": [
+          0.48,
+          0.2,
+          0.46,
+          0.36
+        ],
+        "max_size": 64
+      },
+      "tagline": {
+        "box": [
+          0.48,
+          0.58,
+          0.46,
+          0.1
+        ]
+      },
+      "price": {
+        "box": [
+          0.48,
+          0.74,
+          0.2,
+          0.16
+        ]
+      },
+      "discount": {
+        "box": [
+          0.33,
+          0.06,
+          0.13,
+          0.25
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,6 @@
+row_id,size,level,code,layer,message
+CK-004,post,error,TEXT_OVERFLOW,name,text does not fit at min size 30px (158 chars); truncated with ellipsis
+CK-004,story,error,TEXT_OVERFLOW,name,text does not fit at min size 30px (158 chars); truncated with ellipsis
+CK-008,post,warning,MISSING_IMAGE,photo,"image not found: 'images/missing_photo.png', placeholder drawn"
+CK-008,story,warning,MISSING_IMAGE,photo,"image not found: 'images/missing_photo.png', placeholder drawn"
+CK-008,link,warning,MISSING_IMAGE,photo,"image not found: 'images/missing_photo.png', placeholder drawn"

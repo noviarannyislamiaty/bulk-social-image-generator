@@ -1,0 +1,17 @@
+row_id,size,level,code,layer,message
+CK-004,post,error,TEXT_OVERFLOW,name,text does not fit at min size 30px (158 chars); truncated with ellipsis
+CK-004,post,error,LOW_CONTRAST,tagline,"contrast 1.25:1 < 3.0:1 (AA, 52px) for #E8C468 on ~#F6E0C0"
+CK-004,story,error,LOW_CONTRAST,tagline,"contrast 1.25:1 < 3.0:1 (AA, 52px) for #E8C468 on ~#F6E0C0"
+CK-004,link,error,LOW_CONTRAST,tagline,"contrast 1.32:1 < 3.0:1 (AA, 30px) for #E8C468 on ~#F8E4C7"
+CK-008,post,warning,MISSING_IMAGE,photo,"image not found: 'images/missing_photo.png', placeholder drawn"
+CK-008,story,warning,MISSING_IMAGE,photo,"image not found: 'images/missing_photo.png', placeholder drawn"
+CK-008,link,warning,MISSING_IMAGE,photo,"image not found: 'images/missing_photo.png', placeholder drawn"
+CK-014,post,error,LOW_CONTRAST,tagline,"contrast 1.25:1 < 3.0:1 (AA, 52px) for #E8C468 on ~#F6E0C0"
+CK-014,story,error,LOW_CONTRAST,tagline,"contrast 1.25:1 < 3.0:1 (AA, 52px) for #E8C468 on ~#F6E0C0"
+CK-014,link,error,LOW_CONTRAST,tagline,"contrast 1.32:1 < 3.0:1 (AA, 30px) for #E8C468 on ~#F8E4C7"
+CK-019,post,error,LOW_CONTRAST,tagline,"contrast 1.25:1 < 3.0:1 (AA, 52px) for #E8C468 on ~#F6E0C0"
+CK-019,story,error,LOW_CONTRAST,tagline,"contrast 1.25:1 < 3.0:1 (AA, 52px) for #E8C468 on ~#F6E0C0"
+CK-019,link,error,LOW_CONTRAST,tagline,"contrast 1.32:1 < 3.0:1 (AA, 30px) for #E8C468 on ~#F8E4C7"
+CK-021,post,error,LOW_CONTRAST,tagline,"contrast 1.25:1 < 3.0:1 (AA, 52px) for #E8C468 on ~#F6E0C0"
+CK-021,story,error,LOW_CONTRAST,tagline,"contrast 1.25:1 < 3.0:1 (AA, 52px) for #E8C468 on ~#F6E0C0"
+CK-021,link,error,LOW_CONTRAST,tagline,"contrast 1.32:1 < 3.0:1 (AA, 30px) for #E8C468 on ~#F8E4C7"
